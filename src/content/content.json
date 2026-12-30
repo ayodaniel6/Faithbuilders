@@ -1,0 +1,478 @@
+{
+  "categories": [
+    {
+      "slug": "marriage",
+      "name": "Marriage",
+      "description": "Articles about marriage, family and building healthy Christian homes."
+    },
+    {
+      "slug": "family",
+      "name": "Family",
+      "description": "About the Family"
+    },
+    {
+      "slug": "mentorship",
+      "name": "Mentorship",
+      "description": "Mentorship"
+    },
+    {
+      "slug": "prayer",
+      "name": "Prayer",
+      "description": ""
+    }
+  ],
+  "series": [
+    {
+      "slug": "enter-the-ark-come-into-christ",
+      "title": "Enter the Ark — Come Into Christ",
+      "description": ""
+    },
+    {
+      "slug": "ending-of-the-month",
+      "title": "Ending of the Month",
+      "description": ""
+    }
+  ],
+  "founder": {
+    "name": "Apostle Eberechi Igwe",
+    "role": "Founder",
+    "photo": {
+      "src": "/images/team/Eberechi_Igwe.jpg",
+      "width": 798,
+      "height": 1040
+    },
+    "biography": "For more than two decades, Apostle Eberechi Igwe has walked alongside families, young people, and individuals through seasons of growth, uncertainty, and change.\n\nShe is a mother, grandmother, counsellor, friend, and an ordained minister whose life has been shaped by a deep commitment to faith, people, and the restoration of lives and homes.\n\nHer approach is simple: listen first, understand deeply, and walk with people toward a better place.\n\nOver the years, she has supported many young people and adults as they navigate relationships, family challenges, personal growth, and the search for purpose. Her desire is not simply to give answers, but to create a space where people can speak honestly, feel heard, and discover the strength to move forward.\n\nThrough Faithbuilders, she continues that journey—building stronger homes, encouraging the younger generation, and reminding people that no matter how difficult a season may be, there is always room for growth, healing, and a better tomorrow.",
+    "scripture": "\"Bear one another’s burdens, and so fulfill the law of Christ.”\n\n— Galatians 6:2",
+    "quote": "Sometimes, people don't need someone to judge their story. They simply need someone willing to listen."
+  },
+  "posts": [
+    {
+      "slug": "guiding-the-younger-generation",
+      "title": "Guiding the Younger Generation",
+      "excerpt": "",
+      "body": "Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old. Richard McClintock, a Latin professor at Hampden-Sydney College in Virginia, looked up one of the more obscure Latin words, consectetur, from a Lorem Ipsum passage, and going through the cites of the word in classical literature, discovered the undoubtable source. Lorem Ipsum comes from sections 1.10.32 and 1.10.33 of \"de Finibus Bonorum et Malorum\" (The Extremes of Good and Evil) by Cicero, written in 45 BC. This book is a treatise on the theory of ethics, very popular during the Renaissance. The first line of Lorem Ipsum, \"Lorem ipsum dolor sit amet..\", comes from a line in section 1.10.32.",
+      "image": {
+        "src": "/images/posts/4e77bf2f4d58f6070bf19bbae1940cb2.jpg",
+        "width": 682,
+        "height": 1024
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "prayer"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": false,
+      "status": "draft",
+      "publishedAt": "2026-09-19T11:43:29Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "understanding-forgiveness",
+      "title": "Understanding Forgiveness",
+      "excerpt": "",
+      "body": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like)",
+      "image": {
+        "src": "/images/posts/abf441a90948d851ed4682e8465cd6c7.jpg",
+        "width": 736,
+        "height": 736
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "marriage"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": false,
+      "status": "draft",
+      "publishedAt": "2026-09-19T11:42:26Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "building-strong-christian-homes",
+      "title": "Building Strong Christian Homes",
+      "excerpt": "",
+      "body": "**Lorem Ipsum** is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.",
+      "image": {
+        "src": "/images/posts/107f84b10d36383ebc6bb33cf61db817.jpg",
+        "width": 898,
+        "height": 1600
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": false,
+      "status": "draft",
+      "publishedAt": "2026-09-19T11:41:14Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "god",
+      "title": "God",
+      "excerpt": "",
+      "body": "This is a test Youtube video",
+      "image": null,
+      "youtubeUrl": "https://youtu.be/DKT6m_8vCkA",
+      "categories": [
+        "marriage"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "draft",
+      "publishedAt": "2026-09-19T11:39:48Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "5-days-to-go-the-remaining-days-of-my-life-journey",
+      "title": "5 DAYS TO GO THE REMAINING DAYS OF MY LIFE JOURNEY",
+      "excerpt": "Journeying Into a New Season",
+      "body": "Father, thank You for bringing me to another beautiful Friday.\n\nFive days to go.\n\nI pause again—not to fear the passing of time, but to appreciate the gift of time.\n\nEvery day behind me is a testimony that Your mercy has carried me.\n\nEvery day ahead is another opportunity to know You more, become more like Jesus, love more deeply, serve more faithfully and touch lives intentionally.\n\nLord, I don't know how many days remain in my earthly journey.\n\nBut I know that my times are in Your hands.\n\nTherefore, I surrender my future to You.\n\nI surrender the things I cannot control.\nI surrender the questions I cannot answer.\nI surrender the people I cannot change.\nI surrender the doors I cannot open.\nI surrender the outcomes I cannot determine.\n\nTeach me to trust You with tomorrow while faithfully living today.\n\nFather, help me not to spend the remaining days of my life trying to prove myself.\n\nI don't need to win every argument.\n\nI don't need everyone to understand me.\n\nI don't need to answer every accusation.\n\nI don't need to compare my journey with another person's journey.\n\nI simply want to remain in You and fulfil what You have placed in my hands.\n\nGive me wisdom to know what deserves my attention and what should be released.\n\nGive me discernment to recognize Your answers when they come differently from what I expected.\n\nGive me courage to walk through the doors You open.\n\nGive me patience when You say, “Wait.”\n\nGive me humility when You say, “Change.”\n\nGive me strength when You say, “Keep going.”\n\nLord, let my remaining days be useful days.\n\nLet me notice people.\n\nLet me listen.\n\nLet me encourage.\n\nLet me pray.\n\nLet me teach.\n\nLet me counsel.\n\nLet me visit.\n\nLet me make the call.\n\nLet me care—not only with money, but with presence, compassion, time and genuine love.\n\nThere are people hurting who need someone to see them.\n\nThere are children who need care.\n\nThere are parents who need encouragement.\n\nThere are marriages that need wisdom.\n\nThere are young people who need direction.\n\nThere are wounded people who need to discover that their pain does not have to become the source of somebody else's pain.\n\nFather, make me sensitive to the people You want me to touch.\n\nBut keep me wise enough to understand that I am not their saviour.\n\nYou are.\n\nUse me as a vessel, not as a replacement for You.\n\nAnd Father, as I enter another year, let me become less concerned about how many people know me and more concerned about how many lives I have genuinely helped.\n\nLet my legacy not be possessions alone.\n\nLet it be wisdom shared.\n\nLove demonstrated.\n\nFamilies strengthened.\n\nPeople encouraged.\n\nLives redirected.\n\nPrayers offered.\n\nSeeds planted.\n\nAnd Christ revealed.\n\nMY DECLARATION\n\nI am grateful for where I have been.\n\nI am at peace with what I cannot change.\n\nI release what must not follow me into my next season.\n\nI carry the lessons, not the bitterness.\n\nI carry the wisdom, not the wounds.\n\nI carry faith, not fear.\n\nI will live intentionally.\n\nI will love wisely.\n\nI will serve willingly.\n\nI will remain teachable.\n\nI will use my gifts.\n\nI will touch lives.\n\nI will remain in God and God alone.\n\nFive days to go.\n\nI am not simply getting older.\n\nI am becoming deeper.\n\nI am still here.\n\nI am still useful.\n\nI am still learning.\n\nI am still becoming.\n\nAnd by God's grace,\n\nTHE JOURNEY CONTINUES.\n\n“So teach us to number our days, that we may gain a heart of wisdom.” — Psalm 90:12\n\nAmen. ❤️",
+      "image": {
+        "src": "/images/posts/fb04232c66bcdec2dfc31a0e3096383c.jpg",
+        "width": 736,
+        "height": 1308
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "ending-of-the-month",
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:33:15Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "the-remaining-days-of-my-life-journey",
+      "title": "THE REMAINING DAYS OF MY LIFE JOURNEY",
+      "excerpt": "Friday Morning Prayer & Declaration",
+      "body": "Journeying into a New Season\n\nHeavenly Father,\n\nThank You for this beautiful Friday morning.\n\nThank You for bringing me this far.\n\nSix days from another birthday, I pause—not merely to count the days, but to count the blessings, the lessons, the mercies and the evidence of Your faithfulness.\n\nThere were days I thought I would not make it through,\nbut You brought me through.\n\nThere were seasons I did not understand,\nbut You kept me.\n\nThere were moments I was weak,\nbut Your grace sustained me.\n\nThere were things I lost that I thought I could not live without,\nyet I discovered that You were enough.\n\nFather, as I prepare to enter another season of my life, help me to enter it with wisdom, not baggage.\n\nShow me what must remain.\n\nShow me what must be released.\n\nShow me what I have learned that must become part of who I am.\n\nAnd show me what I have carried for too long that no longer belongs in my future.\n\nI don't want to carry yesterday into a season You are preparing for tomorrow.\n\nI release fear.\n\nI release unnecessary worry.\n\nI release bitterness.\n\nI release old offenses.\n\nI release the need to prove myself.\n\nI release comparison.\n\nI release the burden of being understood by everyone.\n\nI release the things I cannot control.\n\nBut I will keep the lessons.\n\nI will keep the wisdom.\n\nI will keep the compassion.\n\nI will keep the faith.\n\nI will keep the memories that remind me of Your goodness.\n\nAnd I will carry forward everything that has made me wiser and more like Christ.\n\nLord, teach me to understand that getting older is not simply about adding another number.\n\nIt is an invitation to become deeper.\n\nDeeper in You.\n\nDeeper in wisdom.\n\nDeeper in love.\n\nDeeper in discernment.\n\nDeeper in purpose.\n\nDeeper in understanding people.\n\nDeeper in compassion.\n\nFather, I don't know how many days remain in my earthly journey.\n\nBut I know that every day is a gift.\n\nSo help me to stop postponing purpose.\n\nHelp me to stop waiting for everything to become perfect before I begin to do what is in my heart.\n\nGive me courage to use what You have already placed in my hands.\n\nIf I have one person to encourage, let me encourage them.\n\nIf I have one person to teach, let me teach.\n\nIf someone needs a listening ear, let me listen.\n\nIf someone needs a call, let me make the call.\n\nIf someone needs a visit, give me the grace to go.\n\nIf someone needs prayer, let me pray.\n\nIf someone needs practical help and I can help, make me willing.\n\nLet my remaining days become useful days.\n\nFather, there are many people carrying pain—young and old.\n\nSome need care.\n\nSome need direction.\n\nSome need forgiveness.\n\nSome need healing.\n\nSome need someone to notice them.\n\nOpen my eyes to the people You want me to touch.\n\nBut give me wisdom to know that I cannot carry everybody's burden.\n\nHelp me to love people without trying to become their saviour.\n\nYou alone are God.\n\nTeach me to point people toward You while doing my part faithfully.\n\nLord, in this new season, let my life speak louder than my explanations.\n\nLet my character answer what my words cannot.\n\nLet my peace speak where there has been misunderstanding.\n\nLet my fruit speak where there have been accusations.\n\nLet my usefulness speak where people have questioned my worth.\n\nAnd keep me humble enough to continue learning.\n\nFather, I don't want to spend the remaining days of my life looking backward at who hurt me.\n\nI want to look forward at who You are still making me.\n\nI am not finished.\n\nI am still learning.\n\nI am still becoming.\n\nI am still useful.\n\nAnd by Your grace, my story is still unfolding.\n\nAs I count down these six days, prepare my heart for the next season.\n\nMay it not simply be a season of more things, but a season of more purpose.\n\nMore wisdom.\n\nMore peace.\n\nMore love.\n\nMore service.\n\nMore impact.\n\nMore fellowship with You.\n\nMore lives touched.\n\nMore families strengthened.\n\nMore people encouraged.\n\nAnd above everything, more of Jesus in me.\n\nMY DECLARATION\n\nI will not waste the days God gives me.\n\nI will not allow my past to imprison my future.\n\nI will not allow people's opinions to determine my worth.\n\nI will not measure my journey by another person's journey.\n\nI will walk with God.\n\nI will remain teachable.\n\nI will love wisely.\n\nI will serve willingly.\n\nI will forgive sincerely.\n\nI will use my gifts.\n\nI will touch lives.\n\nI will make my remaining days count.\n\nSix days to go.\n\nNot just six days closer to another birthday—\n\nsix days deeper into gratitude,\nsix days closer to a new season,\nsix days of preparing my heart,\nsix days of remembering that life is a gift,\nand six days of saying:\n\n“Lord, whatever remains of my earthly journey, let it belong to You.”\n\nI don't know how many days I have left.\n\nBut I know Who holds my days.\n\nAnd because my days are in Your hands, Father,\n\nI am not afraid of the future.\nI am ready to walk into it with You.\n\nIn Jesus' mighty name,\n\nAmen. Amen. Amen. ❤️",
+      "image": {
+        "src": "/images/posts/a6a4936d6f7b4a3d76b021cb2ccf817b.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "prayer"
+      ],
+      "series": "ending-of-the-month",
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:31:54Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "when-our-label-becomes-our-interpretation",
+      "title": "WHEN OUR LABEL BECOMES OUR INTERPRETATION",
+      "excerpt": "",
+      "body": "Sometimes what God intended to be a season of preparation, we call delay.\n\nWhat was meant to develop endurance, we call punishment.\n\nWhat was meant to teach us discernment, we call rejection.\n\nWhat was meant to produce maturity, we call failure.\n\nWhat was meant to teach us contentment, we call lack.\n\nWhat was meant to redirect our steps, we call a closed door.\n\nAnd before we know it, the name we gave the experience becomes more real to us than the lesson God may be trying to teach us through it.\n\nThat is why we must be careful with the words we use to interpret our seasons.\n\n“This is delay.”\n“This is rejection.”\n“This is failure.”\n“Nothing is working for me.”\n“God has forgotten me.”\n\nAre these facts—or are they conclusions we have reached because we do not yet understand the season?\n\nThe danger of naming a season too quickly\n\nWhen we call something rejection, we may become bitter.\n\nWhen we call it delay, we may become impatient.\n\nWhen we call it failure, we may give up.\n\nWhen we call it abandonment, we may stop trusting.\n\nBut if we pause and ask:\n\n“Lord, what if there is something I am supposed to learn here?”\n\nour posture can change.\n\nWe begin to observe.\n\nWe begin to listen.\n\nWe begin to grow.\n\nWe begin to understand.\n\nThe experience may not have changed, but our understanding of the experience has changed.\n\nAnd sometimes that change in understanding is where maturity begins.\n\nEndurance Teaching Class\n\nDon't be too quick to name what you have not yet understood.\n\nYou may be looking at a chapter and calling it the whole story.\n\nYou may be calling it delay when it is preparation.\n\nYou may be calling it rejection when God is teaching you identity.\n\nYou may be calling it loss when God is teaching you detachment.\n\nYou may be calling it waiting when God is developing endurance.\n\nBefore you label the season, ask God to reveal the lesson.\n\nBecause what we call the season can determine how we respond to it.\n\nAnd if we misunderstand the season, we may fight against the very process through which God is trying to build us.\n\n“Lord, before I call it what I think it is, help me understand what You want to teach me through it.”",
+      "image": {
+        "src": "/images/posts/6d4b1661f5b946755a0137eabc6a8f5b.jpg",
+        "width": 736,
+        "height": 1104
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:27:13Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "prayer-for-the-new-academic-year",
+      "title": "PRAYER FOR THE NEW ACADEMIC YEAR",
+      "excerpt": "Handing the New School Season Over to God",
+      "body": "Heavenly Father, we thank You for the gift of another academic year.\n\nToday, we deliberately hand over this new school season to You. We acknowledge that without You, our efforts are limited, but with You, we can trust the journey ahead.\n\nFather, we commit every school—public and private, primary, secondary and tertiary institutions—into Your hands.\n\nWe commit every school environment, classroom, laboratory, playground, hostel, office, road and every place where learning and development will take place.\n\nWe commit the school owners, administrators, principals, teachers, lecturers, non-academic staff, cleaners, security personnel, drivers, cooks, caregivers and every worker into Your hands.\n\nWe commit every student and child, from the youngest to the oldest, into Your loving care.\n\nWe commit every parent, guardian and caregiver who will carry the responsibility of providing, paying fees, buying books, uniforms and other necessities.\n\nWe commit the Ministries of Education, Ministers and Commissioners of Education, policymakers, education boards, regulators and everyone responsible for decisions concerning education into Your hands.\n\nFather, from the highest authority to the least person serving in the educational system, let Your kingdom come and let Your will be done.\n\nWhere there is corruption, bring righteousness.\nWhere there is confusion, bring wisdom.\nWhere there is negligence, awaken responsibility.\nWhere there is injustice, establish justice.\nWhere there is abuse of authority, bring accountability.\nWhere there is selfishness, teach us to serve.\n\nLet mercy, love, wisdom, understanding and integrity reign throughout our educational system.\n\nFather, protect our children.\n\nLet no evil befall them.\n\nProtect them on their way to school, while they are in school and on their way back home.\n\nProtect them from accidents, violence, abuse, exploitation, bullying, harmful influences, dangerous environments and every form of evil.\n\nGive every child the wisdom to make good choices and the courage to speak when something is wrong.\n\nGive parents and caregivers discernment to know what is happening in the lives of the children entrusted to them.\n\nFather, let our schools become places where children are not only educated but also protected, respected, guided and prepared for life.\n\nGive teachers patience to teach and wisdom to understand that they are shaping lives, not merely delivering lessons.\n\nGive them strength when they are tired, encouragement when they are discouraged and provision for their needs.\n\nStrengthen every parent and caregiver.\n\nFather, You know the burden many parents carry to provide school fees, food, transportation, books, uniforms and other necessities.\n\nBe their Provider.\n\nLet no parent be overwhelmed beyond what they can bear.\n\nOpen doors of honest provision and give parents wisdom to manage what You place in their hands.\n\nFather, let no child be denied the opportunity to learn because of circumstances beyond their control.\n\nGive wisdom to school owners and administrators to make decisions that protect both the children and the workers.\n\nLet education be handled with responsibility, compassion and integrity.\n\nFather, give our children understanding beyond academic knowledge.\n\nTeach them discipline.\nTeach them respect.\nTeach them responsibility.\nTeach them kindness.\nTeach them courage.\nTeach them humility.\nTeach them how to think, not merely what to think.\n\nLet them discover their gifts and use them for good.\n\nMay the knowledge they acquire become useful for their lives and beneficial to their generation.\n\nFather, we pray for the teachers and workers who will encounter difficult children, difficult parents and difficult circumstances.\n\nGive them grace not to respond to pressure with unnecessary harshness.\n\nGive them wisdom to correct without destroying, discipline without humiliating and guide without discouraging.\n\nLet every adult who comes in contact with a child understand the weight of their influence.\n\nFather, make every school environment safer because we have committed it into Your hands.\n\nWe seal every school, every classroom, every vehicle, every hostel, every office and every environment connected with education with the blood of Jesus.\n\nWe cover every child, teacher, parent and worker with the blood of Jesus.\n\nWe reject every plan of the enemy concerning this academic year.\n\nLet every hidden agenda of evil be exposed and brought to nothing.\n\nLet Your light shine where darkness has been operating.\n\nFather, give wisdom to those in authority to make decisions that will benefit the children and the future of our nation.\n\nLet policies be guided by wisdom rather than selfish interest.\n\nLet those entrusted with education remember that they are handling the future of a generation.\n\nAbove all, Lord, let Your purpose prevail.\n\nFrom the highest office to the smallest classroom, let Your will be done.\n\nLet this academic year be a season of growth, wisdom, protection, discovery, discipline, excellence and peace.\n\nAnd when this academic year comes to an end, may we look back with thanksgiving and say:\n\n“The Lord has kept our children.\nThe Lord has kept our schools.\nThe Lord has kept our parents and teachers.\nThe Lord has been faithful.”\n\nWe place the entire academic season into Your hands, Father.\n\nGo before our children.\nWalk with them.\nWatch over them.\nBring them safely home.\n\nMay Your mercy preserve them,\nYour love surround them,\nYour grace sustain them,\nYour wisdom guide them,\nand Your peace rest upon them.\n\nNo child shall be lost.\nNo child shall be forgotten.\nNo evil shall prevail over them.\n\nWe declare that this new academic year belongs to You.\n\nLet Your Kingdom come.\nLet Your will be done.\nIn our schools, in our homes and in the lives of our children.\n\nIn Jesus' mighty name,\nAmen. Amen. Amen.",
+      "image": {
+        "src": "/images/posts/d5cfec24ba61ab07a5f232607aa2e11c.jpg",
+        "width": 285,
+        "height": 428
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "prayer"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:24:19Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "day-5-follow-up-teaching",
+      "title": "🌿 DAY 5 FOLLOW-UP TEACHING",
+      "excerpt": "LOVE SPEAKS TRUTH WITH GRACE",
+      "body": "As we come to the end of our 5-Day Journey to Understanding Love, we need to understand one important truth:\n\nLOVE DOES NOT MEAN SAYING EVERYTHING WE FEEL.\n\nLove has a voice, but love knows how to use its voice.\n\nSometimes the truth needs to be spoken.\nBut how we speak the truth matters.\n\nWe can be right in what we say and wrong in how we say it.\n\nWe can correct someone and still preserve their dignity.\n\nWe can disagree without becoming disrespectful.\n\nWe can tell the truth without using the truth as a weapon.\n\nLOVE SPEAKS TRUTH WITH GRACE.\n\nPaul says:\n\n“Speaking the truth in love...” — Ephesians 4:15\n\nBefore speaking, love asks:\n\nIs it true?\nIs it necessary?\nIs this the right time?\nIs this the right way to say it?\nAm I trying to help or simply trying to win?\n\nBecause sometimes we say, “I am only telling you the truth,” when what we really mean is, “I want you to feel the pain I am feeling.”\n\nThat is not the same thing.\n\nLOVE DOES NOT USE TRUTH TO DESTROY.\n\nLOVE USES TRUTH TO BUILD.\n\nJesus was full of grace and truth (John 1:14).\n\nThis is the balance we need.\n\nTruth without love can become harshness.\n\nLove without truth can become unhealthy tolerance.\n\nBut when truth and love walk together, correction can bring growth, relationships can become healthier, and people can feel valued even when they are being challenged.\n\nAnd this brings us back to everything we have learned during these five days:\n\nLove understands before it concludes.\nLove listens before it judges.\nLove forgives without denying the hurt.\nLove gives people room to grow.\nLove tells the truth without destroying the person.\nLove seeks restoration, not revenge.\n\n❤️ THE REAL QUESTION IS NOT ONLY, “DO I LOVE?”\n\nThe deeper question is:\n\n“Does the way I love look like the love of Christ?”\n\nBecause God is love.\n\nThe more we understand God, the more we should understand love.\n\nAnd the more we understand love, the more our relationships should begin to look different.\n\n🌿 OUR 5-DAY JOURNEY MAY BE ENDING, BUT THE REAL JOURNEY IS JUST BEGINNING.\n\nLet us take what we have learned and live it.\n\nIn our marriages.\nIn our homes.\nWith our children.\nWith our friends.\nIn our churches.\nIn our workplaces.\nAnd even with people who have hurt us.\n\nLet love become more than something we talk about.\nLet love become something people experience when they encounter us.\n\n**LOVE GOD.\n\nLOVE PEOPLE.\nSPEAK TRUTH.\nSHOW GRACE.\nSEEK UNDERSTANDING.\nCHOOSE LOVE EVERY DAY.**\n\nThis is not the end of understanding love.\nIt is the beginning of living it. ❤️🌿\n\nFaithbuilders Family Outreach\nCounselors • Teachers • Intercessors",
+      "image": {
+        "src": "/images/posts/e41ff961e6df2d3bb50e57adff86cdae.jpg",
+        "width": 480,
+        "height": 600
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "enter-the-ark-come-into-christ",
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:21:19Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "day-4-follow-up-teaching",
+      "title": "🌿 DAY 4 FOLLOW-UP TEACHING",
+      "excerpt": "LOVE UNDERSTANDS BEFORE IT CONCLUDES",
+      "body": "Sometimes we are too quick to form an opinion about people.\n\nWe hear one person's version of a story and immediately decide who is right and who is wrong. But the person telling you about someone may not be telling you the whole story.\n\nBefore you conclude, pause and ask:\n\nHave I heard both sides?\nDo I really know this person?\nWhat might I not know about the situation?\nWhat if I were in their position?\n\nLOVE LISTENS BEFORE IT JUDGES.\n\nThis does not mean believing everything someone does is right. It means seeking understanding before passing judgment.\n\nYou can disagree with someone and still try to understand them.\nYou can correct someone without condemning them.\nYou can recognize wrong behaviour without declaring the whole person bad.\n\nUnderstanding is not excusing.\nEmpathy is not agreement.\nListening is not weakness.\n\nTHINK ABOUT MARY MAGDALENE\n\nMary Magdalene before she encountered Jesus was not the same person after she encountered Him.\n\nIf people had continued to judge her only by who she used to be, they would have missed the woman Jesus had transformed.\n\nThe same is true today.\n\nYou may know someone's yesterday, but you may not know what God is doing in their today.\n\nNever make someone's past their permanent identity.\n\nJames 1:19 reminds us:\n\n“Be quick to listen, slow to speak and slow to become angry.”\n\nSo before you make your conclusion about someone:\n\nSlow down.\nListen.\nUnderstand.\nGive room for growth.\nThen discern wisely.\n\n❤️ LOVE SEEKS UNDERSTANDING BEFORE JUDGMENT.\n\nYou may know the chapter they came from, but only God knows the whole story.",
+      "image": {
+        "src": "/images/posts/51485b76d497a8ed6cb69bfa7e4c3863.jpg",
+        "width": 500,
+        "height": 567
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "enter-the-ark-come-into-christ",
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:19:49Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "day-3-follow-up-teaching",
+      "title": "DAY 3 FOLLOW-UP TEACHING",
+      "excerpt": "The Storm Is Not the End",
+      "body": "When Noah was inside the ark, the flood continued for a long time. The fact that the rain kept falling did not mean God had forgotten him.\n\nSometimes, when our circumstances remain difficult, we begin to ask:\n\n“Has God forgotten me?”\n\nBut Genesis 8:1 says:\n\n> “But God remembered Noah…”\n\n\n\nGod had not forgotten him.\n\nThe ark was still floating.\nThe waters were still covering the earth.\nThe storm had not ended yet.\n\nBut God was still working.\n\nThere are seasons when we cannot see what God is doing. We only see the storm.\n\nBut being in a storm does not mean being outside God's care.\n\nIf you belong to Christ, don't allow the difficulty around you to make you doubt the God who is keeping you.\n\nAnd remember: being sealed in Christ does not mean we will never experience storms. It means the storms do not have the final word over our lives.\n\nSo hold on.\n\nKeep trusting.\n\nKeep praying.\n\nKeep learning from Jesus.\n\nKeep your heart anchored in Him.\n\n> The storm may last for a season, but God's faithfulness does not have an expiration date.\n\n\n\nThought for the Day\n\n“When you cannot see what God is doing, remember that His silence is not His absence.”\n\nPrayer\n\nFather, when I am in a season I do not understand, help me remember that You have not forgotten me. Keep my heart secure in Christ. Give me grace to remain faithful, hopeful, and peaceful until the waters recede and Your purpose becomes clear. Amen.\n\nGod remembered Noah.\nGod sees you.\nGod is still with you. 🌿🙏🏾",
+      "image": {
+        "src": "/images/posts/7409a915e2dd58d096e0e2ca67f01f6f.jpg",
+        "width": 736,
+        "height": 1104
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "enter-the-ark-come-into-christ",
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:13:12Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "dont-measure-your-success-by-another-persons-success",
+      "title": "Don't Measure Your Success by Another Person's Success",
+      "excerpt": "Do not measure your success by another person's success.",
+      "body": "Good morning, family and friends.\n\nDo not measure your success by another person's success.\n\nPeople arrive at different destinations through different routes. Some people's journey flows quickly; others move slowly, with many pauses and challenges.\n\nYour journey may not look like someone else's, but that does not mean you are failing.\n\nSometimes what delays us is not the road itself, but the time we spend looking at another person's road.\n\nWhen you keep watching where someone else is going, you may lose focus on where you are going.\n\nSo, remove comparison from your way.\n\nStay on your path.\nBe patient.\nKeep learning.\nKeep working.\nKeep praying.\nKeep moving.\n\nYour pace may be different, but your journey is still valuable.\n\n> Everyone does not have to arrive at the same time. What matters is that you keep moving in the right direction.\n\n\n\nDon't let another person's success make you despise your own progress.\n\nFocus on your lane, trust God's timing, and keep going. Your journey is still unfolding. 🙏🏾🌿",
+      "image": {
+        "src": "/images/posts/c5e3f2643388eabfbcbdd4346ba42b40.jpg",
+        "width": 360,
+        "height": 640
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "mentorship"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:11:00Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "day-2-follow-up-teaching",
+      "title": "DAY 2 FOLLOW-UP TEACHING",
+      "excerpt": "God Shut Him In — Secure in Christ",
+      "body": "When Noah entered the ark, the Bible says:\n\n> “Then the LORD shut him in.” — Genesis 7:16\n\n\n\nNoah did his part—he believed God and entered the ark. God did the rest.\n\nThis gives us a beautiful picture of our life in Christ.\n\nWe come to Christ by faith, but our security is not based on how perfect we are. It is based on God's faithfulness.\n\nEphesians 1:13 tells us that when we believed, we were “marked in him with a seal, the promised Holy Spirit.”\n\nBeing sealed in Christ does not mean we will never face storms.\n\nIt means the storm does not have the final authority over our identity.\n\nWe may face pressure, disappointment, temptation, rejection, or difficult circumstances, but we remain God's children.\n\nThe world may change around us, but our position in Christ remains secure.\n\nSo when you are going through a storm, don't keep asking:\n\n“Will I make it?”\n\nRemember:\n\n“I belong to Christ. He is with me. He will keep me.”\n\nAnd because we are secure in Him, we can continue learning from Him and allowing His character to grow in us.\n\nThought for the Day\n\n> “Our security in Christ is not based on our perfection but on God's faithfulness.”\n\n\n\nPrayer\n\nLord Jesus, thank You that I belong to You. When the storms of life come, help me to remain secure in Your love and faithful to Your ways. Keep me from fear, and help me trust Your promises. Let my confidence in You become stronger every day. Amen.\n\nThe storm may rage outside, but we remain held by God. 🌿🙏🏾",
+      "image": {
+        "src": "/images/posts/a1ff34c92fb7c83615a9a53650b01270.jpg",
+        "width": 1199,
+        "height": 677
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "enter-the-ark-come-into-christ",
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:08:45Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "day-1-follow-up-teaching",
+      "title": "DAY 1 FOLLOW-UP TEACHING",
+      "excerpt": "Enter the Ark — Come Into Christ",
+      "body": "In Noah's generation, the ark was God's provision for preservation. Noah did not build the ark and then wait for the flood before entering. He believed God, obeyed, and entered.\n\nToday, Christ is our place of salvation.\n\nJesus is not simply someone we learn about. He is the One we are called to come to, trust, follow, and remain in.\n\nWhen we come to Christ, we receive forgiveness, a new beginning, and a new identity.\n\nThe world around us may be full of confusion, pressure, fear, and changing values, but we don't have to allow those things to determine who we become.\n\nWe have entered into Christ.\n\nThat means our old life no longer has to control us.\n\nOur environment may change, but our identity in Christ remains.\n\nThe important question is not only:\n\n“Am I around the world?”\n\nBut:\n\n“Is the world becoming my teacher?”\n\nLet us remain close to Jesus, learn from Him, and allow His Word and Spirit to shape our lives.\n\nThought for the Day\n\n> “The storm may be around you, but when Christ is your refuge, the storm does not have to become your character.”\n\n\n\nPrayer\n\nLord Jesus, I choose to come to You and remain in You. Help me not to allow the world around me to change the new person You are forming in me. Teach me Your ways, strengthen my faith, and keep my heart anchored in You. May Christ be seen in the way I live. Amen.\n\nCome to Christ.\nRemain in Christ.\nBecome like Christ. 🌿🙏🏾",
+      "image": {
+        "src": "/images/posts/be47dc9596ddf67e65defa17fbc22cf4.jpg",
+        "width": 1024,
+        "height": 1536
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": "enter-the-ark-come-into-christ",
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T11:06:38Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "new-week-new-season-prayer",
+      "title": "🌙 NEW WEEK • NEW SEASON PRAYER",
+      "excerpt": "Good morning family and friends, it's another beautiful Sunday a beginning of a new week and a new season, a new us old things have passed away, we are in new us.",
+      "body": "A Prayer to Begin Again\n\nFather, in the name of Jesus, we thank You for bringing us into a new week and a new season.\n\nWe leave behind what ended with the past week and step forward with renewed faith, fresh hope and a heart ready to learn.\n\nIn the name of Jesus, we reject every evil intention, every work of darkness and every plan that is not of God against us, our homes, our marriages, our children and all that concerns us.\n\nWe declare peace, progress, love, kindness and favour over this new season.\n\nLord, as we continue our journey of becoming more like Jesus, help us not to be distracted by things that do not produce love, peace and spiritual growth.\n\nGive us wisdom to manage everything You have entrusted to us—our relationships, marriages, children, finances, gifts, opportunities, time and influence.\n\nTeach us to communicate without blame and control.\n\nTeach us to listen before responding.\n\nTeach us to correct without condemning.\n\nTeach us to disagree without destroying.\n\nTeach us to forgive without keeping records of wrongs.\n\nAnd Lord, heal every old hurt that has been influencing our present.\n\nHeal the wounds we have hidden.\nHeal the disappointments we have carried.\nHeal the words that still hurt.\nHeal the experiences that have made us afraid to trust and love.\n\nHelp us not to carry yesterday's pain into today's relationships.\n\nWhere we have made mistakes, give us wisdom to learn.\n\nWhere we have hurt others, give us humility to make things right.\n\nWhere we have been hurt, give us grace to heal.\n\nWhere we have lost our way, lead us back to Your purpose.\n\nFather, let this new season not only change our circumstances—change us.\n\nGive us a renewed mind, a softer heart, wiser words and better responses.\n\nMay our Christianity be seen in the way we love, forgive, communicate, serve and treat people.\n\nWe declare over this new week:\n\nWe will grow.\nWe will heal.\nWe will learn.\nWe will love better.\nWe will communicate better.\nWe will manage wisely.\nWe will walk in peace.\nWe will become more like Jesus.\n\nMay this new season favour us.\n\nMay God's wisdom guide us, His peace guard us, His grace sustain us and His presence go before us.\n\nWe enter this new week without fear, without bitterness and without unnecessary distractions.\n\nWe enter with faith, wisdom, peace, love, hope and expectation.\n\nIn Jesus' mighty name,\n\nAMEN! AMEN! AMEN! 🙏🏽❤️\n\nWELCOME TO A NEW WEEK.\n\nWELCOME TO A NEW SEASON.\nMAY WE BECOME MORE LIKE JESUS. 🌿✨",
+      "image": {
+        "src": "/images/posts/76b762fb073c166232e24c3906f20f5c.jpg",
+        "width": 1200,
+        "height": 1500
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "prayer"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T10:58:34Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "weekend-closing-prayer",
+      "title": "🙏🏽 WEEKEND CLOSING PRAYER",
+      "excerpt": "Ending Wickedness, Weakness & Negativity",
+      "body": "Father, in the name of Jesus, we thank You for bringing us safely to the end of another week.\n\nBefore we enter a new week and a new season, we surrender everything that does not represent You.\n\nIn the name of Jesus, let every form of wickedness working against our lives, homes, marriages, children and relationships come to an end.\n\nLet every evil intention, manipulation, confusion, hatred, bitterness and negativity lose its power over us.\n\nWe put an end to every weakness that keeps making us repeat what we have already decided to leave behind.\n\nWeakness to anger—end.\nWeakness to unforgiveness—end.\nWeakness to blame and control—end.\nWeakness to fear—end.\nWeakness to negative thinking—end.\nWeakness to unhealthy reactions—end.\n\nLord, give us the strength to become what You are teaching us to become.\n\nWe refuse to carry old wounds, old arguments, old offenses and old disappointments into a new week.\n\nWhatever needs to end, give us grace to end it.\nWhatever needs to heal, heal it.\nWhatever needs to change, change it.\nWhatever needs to be released, give us courage to release it.\n\nFather, let negativity end with this week.\n\nWe will not allow yesterday's pain to control tomorrow's decisions.\n\nWe will not punish people who did not hurt us for the wounds of those who did.\n\nWe will not allow fear to speak louder than faith.\n\nWe will not allow our past mistakes to become our identity.\n\nWe will not allow bitterness to occupy the space where love should live.\n\nAs we prepare to enter a new week, clean our hearts, renew our minds and strengthen our spirits.\n\nTeach us to communicate without blame, love without control, correct without condemnation, forgive without keeping records, and listen without assuming.\n\nGive us wisdom to manage everything You have entrusted to us.\n\nLet wickedness end.\nLet weakness end.\nLet negativity end.\nLet confusion end.\nLet bitterness end.\nLet unnecessary conflict end.\n\nAnd let peace, wisdom, healing, love, kindness, self-control, understanding and progress begin.\n\nLord, as we cross from this week into a new one, may we not simply enter a new week with the same old ways.\n\nMake us new in our thinking.\nNew in our attitudes.\nNew in our communication.\nNew in our relationships.\nNew in our responses.\n\nHelp us to continue our journey of becoming more like Jesus.\n\nWe declare that what ended this weekend will not follow us into the new week.\n\nWe enter the new week with clean hearts, renewed minds, stronger faith and fresh hope.\n\nThe old is behind us.\nThe new is before us.\nGrace is ahead of us.\nGod is with us.\n\nIn Jesus' mighty name,\n\nAMEN! AMEN! AMEN! 🙏🏽❤️\n\nWe close this week in peace and enter the new week with God.",
+      "image": null,
+      "youtubeUrl": "",
+      "categories": [
+        "prayer"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-09-19T10:51:38Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "when-you-need-someone-to-listen",
+      "title": "When You Need Someone to Listen",
+      "excerpt": "Sometimes the first step toward finding a way forward is simply having a safe place to speak honestly.",
+      "body": "There are things people carry quietly.\n\nA concern about their marriage.\n\nA struggle with their children.\n\nA decision they do not know how to make.\n\nA mistake they are afraid to talk about.\n\nA question about their faith.\n\nSometimes, the hardest part is not knowing what to do. It is feeling that there is nobody you can talk to.\n\n**You do not have to carry everything alone**\n\nAsking for counsel does not mean that you are weak.\n\nIt means that you recognize the value of perspective.\n\nThere are moments when our emotions make it difficult to see clearly. A trusted and compassionate person can help us slow down, examine what is happening, and consider a healthier way forward.\n\nGood counsel does not take responsibility for your life away from you.\n\nIt helps you understand it better.\n\n**A safe conversation matters**\n\nPeople need places where they can speak without immediately being condemned.\n\nThat does not mean that difficult truths should be avoided.\n\nIt means that truth can be communicated with compassion.\n\nSometimes, people are already aware that something needs to change. What they need is someone willing to walk with them through the process.\n\n**There is always room to grow**\n\nWhatever season you may be experiencing, remember that one difficult chapter does not have to become the entire story.\n\nThere is room for reflection.\n\nThere is room for forgiveness.\n\nThere is room for wisdom.\n\nThere is room for change.\n\nAnd there is room to begin again.\n\n**Sometimes, the first step forward is simply opening up.**",
+      "image": {
+        "src": "/images/posts/patrick-fore-b_SHPU5M3nk-unsplash.jpg",
+        "width": 1600,
+        "height": 1067
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-08-09T05:20:13Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "to-the-young-person-searching-for-direction",
+      "title": "To the Young Person Searching for Direction",
+      "excerpt": "You do not have to have your entire life figured out today. Growth is a journey, and every season has something to teach you.",
+      "body": "There is a lot of pressure on young people today.\n\nYou are expected to know what you want to become, where you are going, what career you will pursue, and sometimes even who you are supposed to be.\n\nBut life does not always work that way.\n\nThere are seasons when you have questions without answers.\n\nThere are moments when your friends seem to be moving ahead while you feel as though you are standing still.\n\nDo not allow that feeling to convince you that your life has no direction.\n\n##Your journey is your own\n\nEveryone does not discover purpose at the same age.\n\nSome people discover what they love early. Others need time, experience, mistakes, mentorship, and reflection before they begin to understand their path.\n\nDo not measure your entire journey against someone else's chapter.\n\nInstead, ask yourself:\n\n##What am I learning?\n\n##What kind of person am I becoming?\n\n##What gifts and abilities have I been given?\n\nThese questions can be more valuable than simply asking how quickly you are progressing.\n\n##Seek wise people\n\nOne of the greatest gifts a young person can have is access to people who are willing to guide them.\n\nFind mentors.\n\nAsk questions.\n\nListen to people who have walked paths you are only beginning to understand.\n\nYou do not have to make every mistake yourself.\n\nWisdom allows us to learn from the experiences of others.\n\n##Keep growing\n\nYour current circumstances do not have to define your future.\n\nKeep learning.\n\nKeep developing your character.\n\nKeep building meaningful relationships.\n\nKeep your faith.\n\nAnd when you are uncertain, do not be afraid to ask for help.\n\nThere is strength in saying, **\"I don't know. Can you help me?\"**\n\nYour journey is still unfolding.\n\nGive yourself permission to grow.\n\n**You may not see the whole road yet, but that does not mean there is no road ahead.**",
+      "image": {
+        "src": "/images/posts/monica-melton-oc_XTqWezp4-unsplash.jpg",
+        "width": 1600,
+        "height": 1067
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "mentorship"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-08-09T05:16:31Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "when-communication-becomes-the-bridge",
+      "title": "When Communication Becomes the Bridge",
+      "excerpt": "Strong families are not built by avoiding difficult conversations. They are built when people learn to speak, listen, forgive, and understand one another.",
+      "body": "A home can be filled with love and still struggle with communication.\n\nSometimes, the problem is not that people do not care about one another. It is that they have stopped knowing how to express what they feel.\n\nA husband may be carrying concerns he has never learned to communicate. A wife may feel unheard. Children may withdraw because they believe nobody understands them.\n\nOver time, silence can create a distance that was never intended.\n\n##Learning to listen\n\nCommunication begins with listening.\n\nBefore we rush to defend ourselves, explain our position, or point out what someone else has done wrong, we should learn to listen to understand.\n\nA conversation changes when the person speaking feels safe enough to be honest.\n\nThis does not mean that every opinion is correct or that every disagreement will disappear. It simply means that people are given room to express themselves without immediately being judged.\n\n##Building a healthier home\n\nA healthy home is not a home without disagreement.\n\nIt is a home where disagreement does not destroy respect.\n\nThere will be difficult conversations. There will be misunderstandings. There will be moments when patience is tested.\n\nBut these moments can also become opportunities to understand one another more deeply.\n\nSometimes, a simple conversation can become the beginning of restoration.\n\nSometimes, saying \"I understand\" can mean more than saying \"I am right.\"\n\n##A reminder\n\nIf your home is going through a difficult season, do not assume that distance must become permanent.\n\nStart with a conversation.\n\nStart with listening.\n\nStart with humility.\n\nAnd when the conversation is difficult, remember that seeking wise counsel is not a sign of weakness. Sometimes, having someone help you see the situation differently can make all the difference.\n\n**Strong homes are built one conversation at a time.**",
+      "image": {
+        "src": "/images/posts/priscilla-du-preez-7s3biR6HATU-unsplash.jpg",
+        "width": 1600,
+        "height": 1067
+      },
+      "youtubeUrl": "",
+      "categories": [
+        "family"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": true,
+      "status": "published",
+      "publishedAt": "2026-08-09T05:13:39Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    },
+    {
+      "slug": "building-strong-homes",
+      "title": "Building Strong Homes",
+      "excerpt": "A strong Christian home requires love, patience and communication.",
+      "body": "## Communication\n\nHealthy communication requires listening and understanding.\n\n> A home is built intentionally.\n\n### Three things that matter\n\n- Love\n- Patience\n- Forgiveness",
+      "image": null,
+      "youtubeUrl": "",
+      "categories": [
+        "marriage"
+      ],
+      "series": null,
+      "seriesOrder": null,
+      "featured": false,
+      "status": "published",
+      "publishedAt": "2026-08-09T01:53:09Z",
+      "seoTitle": "",
+      "seoDescription": ""
+    }
+  ]
+}
