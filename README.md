@@ -17,6 +17,7 @@ Then open http://localhost:3000.
 - `supabase/schema.sql`: tables and access rules; `supabase/seed.sql`: the original posts
 - `src/lib/content.ts`: the only place public pages read content from
 - `src/content/content.json`: founder profile, plus the posts used when Supabase is not set up
+- `vercel.json`: calls `/api/keep-awake` once a day so the free Supabase project is less likely to pause
 - `src/lib/site.ts`: email, phone and social links; empty values are hidden
 
 Post bodies are Markdown. Videos stay on YouTube.
