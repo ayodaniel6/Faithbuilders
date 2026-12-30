@@ -7,7 +7,9 @@ import { getCategories, getPosts } from "@/lib/content";
 type Props = PageProps<"/blog/category/[slug]">;
 
 export async function generateStaticParams() {
-  return (await getCategories()).map(({ slug }) => ({ slug }));
+  const slugs = (await getCategories()).map(({ slug }) => ({ slug }));
+  // Next.js needs at least one entry, even for an empty site.
+  return slugs.length ? slugs : [{ slug: "none" }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

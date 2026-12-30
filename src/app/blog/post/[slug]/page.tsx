@@ -2,10 +2,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import Markdown from "react-markdown";
-import remarkBreaks from "remark-breaks";
-import remarkGfm from "remark-gfm";
 import { CopyLink } from "@/components/copy-link";
+import { PostBody } from "@/components/post-body";
 import { Video } from "@/components/video";
 import { getCategories, getPost, getPosts, getSeries } from "@/lib/content";
 import { formatDate, readingTime, youtubeId } from "@/lib/format";
@@ -14,7 +12,9 @@ import { site } from "@/lib/site";
 type Props = PageProps<"/blog/post/[slug]">;
 
 export async function generateStaticParams() {
-  return (await getPosts()).map(({ slug }) => ({ slug }));
+  const slugs = (await getPosts()).map(({ slug }) => ({ slug }));
+  // Next.js needs at least one entry, even for an empty site.
+  return slugs.length ? slugs : [{ slug: "none" }];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -91,10 +91,7 @@ export default async function PostPage({ params }: Props) {
 
       <div className="prose">
         {video && <Video id={video} title={post.title} />}
-        {/* remark-breaks keeps the line breaks that prayers rely on. */}
-        <Markdown remarkPlugins={[remarkGfm, remarkBreaks]}>
-          {post.body}
-        </Markdown>
+        <PostBody text={post.body} />
       </div>
 
       {series && series.posts.length > 1 && (

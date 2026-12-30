@@ -13,14 +13,22 @@ Then open http://localhost:3000.
 
 ## Where things are
 
-- `src/content/content.json`: posts, categories, series and founder profile
-- `src/lib/content.ts`: the only place pages read content from (Supabase goes here later)
+- `/admin`: sign in to write, edit, publish and delete posts
+- `supabase/schema.sql`: tables and access rules; `supabase/seed.sql`: the original posts
+- `src/lib/content.ts`: the only place public pages read content from
+- `src/content/content.json`: founder profile, plus the posts used when Supabase is not set up
 - `src/lib/site.ts`: email, phone and social links; empty values are hidden
-- `public/images`: pictures
-- `src/app`: pages and styles
 
-Post bodies are Markdown. Set `status` to `draft` to keep a post off the site.
-Videos stay on YouTube: put the link in `youtubeUrl`.
+Post bodies are Markdown. Videos stay on YouTube.
+
+## Set up Supabase
+
+1. In the SQL Editor, run `supabase/schema.sql`, then `supabase/seed.sql`.
+2. Under Authentication, turn off new sign-ups, then add your user with a password.
+3. In the SQL Editor, make that user an admin:
+   `insert into public.admins select id from auth.users where email = 'you@example.com';`
+4. Copy `.env.example` to `.env.local` and fill in the two values.
+5. Add the same two values to the Vercel project's environment variables.
 
 ## Deploy
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { HeroArt } from "@/components/hero-art";
 import { PostCard } from "@/components/post-card";
 import { getCategories, getFeaturedPosts, getFounder } from "@/lib/content";
-import { site } from "@/lib/site";
+import { hasContact, site } from "@/lib/site";
 
 const work = [
   [
@@ -115,29 +115,33 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="contact" className="contact">
-        <div className="band">
-          <h2>Sometimes, the first step is simply reaching out</h2>
-          <p>
-            Whether you would like to learn more about Faithbuilders, seek
-            guidance, discuss a family concern, or simply have a conversation,
-            we would be glad to hear from you.
-          </p>
-          <div className="contact-links">
-            <a className="button" href={`mailto:${site.email}`}>
-              {site.email}
-            </a>
-            {site.phone && (
-              <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
-            )}
-            {socials.map(([name, href]) => (
-              <a key={name} href={href}>
-                {name}
-              </a>
-            ))}
+      {hasContact && (
+        <section id="contact" className="contact">
+          <div className="band">
+            <h2>Sometimes, the first step is simply reaching out</h2>
+            <p>
+              Whether you would like to learn more about Faithbuilders, seek
+              guidance, discuss a family concern, or simply have a conversation,
+              we would be glad to hear from you.
+            </p>
+            <div className="contact-links">
+              {site.email && (
+                <a className="button" href={`mailto:${site.email}`}>
+                  {site.email}
+                </a>
+              )}
+              {site.phone && (
+                <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
+              )}
+              {socials.map(([name, href]) => (
+                <a key={name} href={href}>
+                  {name}
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </>
   );
 }

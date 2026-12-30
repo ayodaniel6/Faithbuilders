@@ -9,10 +9,15 @@ export const site = {
   description:
     "Building stronger homes, guiding the younger generation and strengthening communities.",
   location: "Lagos, Nigeria",
-  // Carried over from the old site. Confirm this inbox is yours before launch.
-  email: "hello@faithbuilders.org",
+  // Add an address here once the domain is registered.
+  email: "",
   phone: "",
   facebook: "",
   instagram: "",
   youtube: "",
 };
+
+/** The contact section and its links appear once any of these is filled in. */
+export const hasContact = Boolean(
+  site.email || site.phone || site.facebook || site.instagram || site.youtube,
+);

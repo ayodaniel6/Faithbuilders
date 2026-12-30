@@ -32,3 +32,13 @@ export function youtubeId(link: string): string | null {
   }
   return id && /^[\w-]{11}$/.test(id) ? id : null;
 }
+
+/** "Don't Stop!" becomes "dont-stop". */
+export function slugify(text: string) {
+  return text
+    .normalize("NFKD")
+    .toLowerCase()
+    .replace(/['’\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}

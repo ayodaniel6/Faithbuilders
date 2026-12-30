@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Figtree, Marcellus } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
-import { site } from "@/lib/site";
+import { hasContact, site } from "@/lib/site";
 import "./globals.css";
 
 const heading = Marcellus({
@@ -27,7 +27,7 @@ const links = [
   ["/blog", "Blog"],
   ["/#about", "About"],
   ["/#founder", "Founder"],
-  ["/#contact", "Contact"],
+  ...(hasContact ? [["/#contact", "Contact"]] : []),
 ];
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -62,8 +62,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <p>{site.description}</p>
             <p>
               {site.location}
-              <br />
-              <a href={`mailto:${site.email}`}>{site.email}</a>
+              {site.email && (
+                <>
+                  <br />
+                  <a href={`mailto:${site.email}`}>{site.email}</a>
+                </>
+              )}
             </p>
           </div>
         </footer>
