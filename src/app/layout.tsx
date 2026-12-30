@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: site.name, template: `%s | ${site.name}` },
   description: site.description,
+  // Proves to Google Search Console that this site is ours. Keep it here.
+  verification: { google: "c6E3Xsf_LrXthfhe9VJk4z-QMLseis02VCaZEJG2vLk" },
   openGraph: {
     siteName: site.name,
     type: "website",
