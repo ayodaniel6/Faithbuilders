@@ -30,6 +30,7 @@ export default async function Home() {
     getCategories(),
     getFounder(),
   ]);
+  const [verse, reference] = founder.scripture.split(/\n+/);
   const socials = [
     ["Facebook", site.facebook],
     ["Instagram", site.instagram],
@@ -60,7 +61,7 @@ export default async function Home() {
             All posts
           </Link>
         </div>
-        <div className="cards">
+        <div className="cards reveal-each">
           {featured.map((post) => (
             <PostCard key={post.slug} post={post} categories={categories} />
           ))}
@@ -68,22 +69,17 @@ export default async function Home() {
       </section>
 
       <section id="about" className="about">
-        <div className="band">
-          <h2>Faith that strengthens the home and the community</h2>
-          <div className="two-columns">
+        <div className="band about-columns">
+          <div className="reveal">
+            <h2>Healthy homes are the foundation of healthy communities</h2>
             <p>
-              We believe that healthy homes are the foundation of healthy
-              communities. Through Christian values, counselling, mentorship and
-              practical support, we seek to help individuals and families
-              navigate the realities of everyday life.
-            </p>
-            <p>
-              Our work extends beyond the home. We are passionate about helping
-              young people discover purpose, develop character and grow into
-              people who can positively influence their generation.
+              Through Christian values, counselling, mentorship and practical
+              support, we help individuals and families navigate the realities
+              of everyday life, and young people discover purpose and develop
+              character.
             </p>
           </div>
-          <dl className="work">
+          <dl className="work reveal-each">
             {work.map(([name, text]) => (
               <div key={name}>
                 <dt>{name}</dt>
@@ -94,8 +90,17 @@ export default async function Home() {
         </div>
       </section>
 
+      <section className="verse">
+        <div className="weave weave-strip" />
+        <figure className="band reveal">
+          <blockquote>“{verse.replace(/^["“]|["”]$/g, "")}”</blockquote>
+          <figcaption>{reference.replace(/^—\s*/, "")}</figcaption>
+        </figure>
+        <div className="weave weave-strip" />
+      </section>
+
       <section id="founder" className="band founder">
-        <figure>
+        <figure className="reveal">
           <Image
             src={founder.photo!.src}
             alt={founder.name}
@@ -104,20 +109,25 @@ export default async function Home() {
             sizes="(max-width: 800px) 90vw, 480px"
           />
         </figure>
-        <div>
+        <div className="reveal">
+          <p className="meta">Meet our founder</p>
           <h2>{founder.name}</h2>
-          <p className="meta">{founder.role}</p>
-          {founder.biography.split(/\n{2,}/).map((text) => (
+          <blockquote>“{founder.quote}”</blockquote>
+          {founder.summary.split(/\n{2,}/).map((text) => (
             <p key={text}>{text}</p>
           ))}
-          <blockquote>{founder.quote}</blockquote>
-          <p className="scripture">{founder.scripture.replace(/\n+/g, "\n")}</p>
+          <details>
+            <summary>Read her full story</summary>
+            {founder.biography.split(/\n{2,}/).map((text) => (
+              <p key={text}>{text}</p>
+            ))}
+          </details>
         </div>
       </section>
 
       {hasContact && (
         <section id="contact" className="contact">
-          <div className="band">
+          <div className="band reveal">
             <h2>Sometimes, the first step is simply reaching out</h2>
             <p>
               Whether you would like to learn more about Faithbuilders, seek
@@ -126,9 +136,12 @@ export default async function Home() {
             </p>
             <div className="contact-links">
               {site.email && (
-                <a className="button" href={`mailto:${site.email}`}>
-                  {site.email}
-                </a>
+                <>
+                  <a className="button" href={`mailto:${site.email}`}>
+                    Send us an email
+                  </a>
+                  <span className="address">{site.email}</span>
+                </>
               )}
               {site.phone && (
                 <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
@@ -140,6 +153,15 @@ export default async function Home() {
               ))}
             </div>
           </div>
+          <svg
+            className="hills"
+            viewBox="0 0 1200 130"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path d="M0 70C220 0 420 90 660 45S1010 5 1200 60V130H0Z" fill="#3f7a55" />
+            <path d="M0 100C260 35 520 115 760 75S1080 55 1200 95V130H0Z" fill="#0f3d31" />
+          </svg>
         </section>
       )}
     </>

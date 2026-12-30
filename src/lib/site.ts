@@ -9,8 +9,8 @@ export const site = {
   description:
     "Building stronger homes, guiding the younger generation and strengthening communities.",
   location: "Lagos, Nigeria",
-  // Add an address here once the domain is registered.
-  email: "",
+  // Switch this to the domain's own address once it is registered.
+  email: "faithbuildersfamilyoutreach@gmail.com",
   phone: "",
   facebook: "",
   instagram: "",
